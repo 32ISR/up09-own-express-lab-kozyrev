@@ -1,0 +1,30 @@
+{
+  "name": "up09-own-express-lab-kozyrev",
+  "version": "1.0.0",
+  "description": "- Разработать REST API для сайта, который создавали на дисциплине **SEO-оптимизация**. - Тематика и сущности определяются вами в соответствии с тематикой сайта (блог, магазин, портфолио, новостной сайт и т.д.). - Пользователи могут регистрироваться, авторизовываться, просматривать публичный контент, а авторизованные — создавать и управлять своими записями. - Администратор управляет всем контентом и пользователями. - Внутри репозитория необходимо создать Bruno-коллекцию, описывающую все эндпоинты API.",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/32ISR/up09-own-express-lab-kozyrev.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/32ISR/up09-own-express-lab-kozyrev/issues"
+  },
+  "homepage": "https://github.com/32ISR/up09-own-express-lab-kozyrev#readme",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^12.9.0",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "nodemon": "^3.1.14"
+  }
+}
